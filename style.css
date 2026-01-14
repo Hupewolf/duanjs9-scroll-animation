@@ -50,3 +50,41 @@ img {
     width: 100%;
     border-radius: 20px;
 }
+
+#snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    color: white;
+    user-select: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.snowflake {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+@media screen and (max-width: 1024px) {
+    .section {
+        font-size: 24px;
+        padding: 10px;
+    }
+    body {
+        overflow-x: hidden;
+    }
+}
